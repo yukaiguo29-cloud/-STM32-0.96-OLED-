@@ -1,0 +1,11 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\keil5\ARM\ARMCC\Bin'
+Build target 'C8T6'
+compiling motor.c...
+"no source": Error:  #5: cannot open source input file "..\Core\Src\motor.c": No such file or directory
+..\Core\Src\motor.c: 0 warnings, 1 error
+compiling pid.c...
+"no source": Error:  #5: cannot open source input file "..\Core\Src\pid.c": No such file or directory
+..\Core\Src\pid.c: 0 warnings, 1 error
+"C8T6\C8T6.axf" - 2 Error(s), 0 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:01
